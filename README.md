@@ -194,9 +194,20 @@ This standalone project does not bundle third-party model weights, the PawCAD SD
 
 ## Related Product
 
-For viewing CAD drawings and 3D models, we recommend [PawCAD](https://www.pawcad.cc). Refer to the website for supported formats and platform availability.
+### PawCAD
 
-PawCAD is a separate, proprietary application, not a component of AI Prompt to 3D. Releases explicitly titled "PawCAD" distribute its installers, not releases of this AI tool. The source archives automatically attached by GitHub contain this repository's AI Prompt to 3D source code, not the PawCAD application source.
+[PawCAD](https://www.pawcad.cc) is a CAD and 3D model viewer focused on drawing review, annotation, measurement, and format conversion. It brings 2D drawings and 3D models into a dedicated review workflow without modifying the source geometry.
+
+- **Drawing and model viewing:** Navigate 2D drawings and inspect 3D models with view controls, layer visibility, and model-tree navigation where supported.
+- **Annotations and measurements:** Add review notes and take measurements with tools appropriate to the drawing or model. Measurement accuracy depends on the source geometry and available tools.
+- **Format conversion:** Convert supported documents and models, including PDF to DXF, 2D drawings to PDF or PNG, and 3D models to STEP or IGES, subject to format-specific limitations.
+- **File access and organization:** Work with local files, PawCAD cloud storage, and supported third-party storage connections.
+
+For AI Prompt to 3D users, PawCAD provides a separate viewing workflow for generated GLB and STL files. Conversion does not recover engineering-grade CAD surfaces from primitive or triangle geometry.
+
+Visit **[www.pawcad.cc](https://www.pawcad.cc)** for product information and supported formats. Feature availability, format compatibility, and measurement and conversion capabilities vary by platform and release.
+
+PawCAD is a separate, proprietary application, not a dependency or component of AI Prompt to 3D. Releases explicitly titled "PawCAD" distribute its installers. GitHub-generated source archives contain the AI Prompt to 3D source code, not the PawCAD application source.
 
 ## License
 
