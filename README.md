@@ -6,8 +6,6 @@ AI Prompt to 3D uses a text model to produce a structured scene description, val
 
 The project is intended for low-poly concept models, simple furniture, block-style objects, and experiments with language-driven procedural geometry. It is not a precision CAD system or a text-to-3D diffusion model.
 
-**Looking for a CAD and 3D drawing viewer? We recommend [PawCAD](https://www.pawcad.cc).** Refer to the website for supported formats and platform availability.
-
 ## Features
 
 - Natural-language input through a compatible Chat Completions API.
@@ -193,6 +191,12 @@ python -m unittest discover -s tests -v
 Tests cover primitive dimensions, scene validation, GLB round-trip loading, export and overwrite protection, endpoint validation, and a simulated API response. They do not require credentials or make live AI requests.
 
 This standalone project does not bundle third-party model weights, the PawCAD SDK, or private application code.
+
+## Related Product
+
+For viewing CAD drawings and 3D models, we recommend [PawCAD](https://www.pawcad.cc). Refer to the website for supported formats and platform availability.
+
+PawCAD is a separate, proprietary application, not a component of AI Prompt to 3D. Releases explicitly titled "PawCAD" distribute its installers, not releases of this AI tool. The source archives automatically attached by GitHub contain this repository's AI Prompt to 3D source code, not the PawCAD application source.
 
 ## License
 
